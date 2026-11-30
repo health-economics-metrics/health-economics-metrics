@@ -5,6 +5,8 @@ description: Answer health economics questions and build cost/value arguments (Q
 
 # Health economics metrics — applying this repo
 
+This is a content repo (93 Markdown topics, 115 locale directories), not software: nothing to install. The maintainer-side sibling is `health-economics-metrics-maintainer-skill`.
+
 This repo (`locales/<locale>/topics/<slug>/index.md`, e.g. `locales/en-gb-oxendict/topics/cost-of-delay/index.md`) is a curated reference: one file per metric or concept, each with a
 definition, why it matters, the math, a worked example, the software-engineering connection,
 pitfalls, and sources. Your job is to use it as ground truth rather than recalling health
@@ -18,7 +20,7 @@ willingness-to-pay thresholds, terminology) and known pitfalls that generic know
    business case / argument?
 2. **Find the topic(s).** Scan `README.md` — it's a categorized index with a one-line hook per
    topic — to identify the most relevant file(s) in `locales/en-gb-oxendict/topics/` (the default
-   locale; the same 91 topics also exist translated under `locales/<other-locale>/topics/`). Read
+   locale; the same 93 topics also exist translated under `locales/<other-locale>/<topics-dir>/`, where non-English locales translate the directory name and slugs, e.g. `locales/es-es/temas/`; match topics across locales by the identical `.locale-peer-id`). Read
    the full file(s), not just the README hook line.
 3. **Follow cross-links.** Topic files link to related topics inline via `../<slug>/` (e.g.
    cost-of-delay/index.md links to ../wsjf-and-cd3/ and ../discounting-and-time-preference/). A
@@ -77,3 +79,9 @@ goes into a live business case.
   [willingness-to-pay-thresholds](../../locales/en-gb-oxendict/topics/willingness-to-pay-thresholds/).
 - Don't present a computed metric without at least one caveat from that topic's Pitfalls section
   when it's plausibly relevant.
+
+## Troubleshooting
+
+- Slug not found: copy it from `README.md` (which links every topic), not from memory.
+- A translated locale looks empty: check its translated topics directory (`temas`, `主题`, `pynciau`), not `topics/`.
+- Machine-readable listing: the built site publishes `llms.txt` / `llms.json` and sitemaps.
