@@ -8,7 +8,7 @@
 - Full-language locales translate the topic slug too: each directory name is derived from that locale's own H1 by `bin/localize-slugs`. The English dialects (`en-us`, `en-gb`, `en-001`, `en-150`, `en-gb-oxendict`) keep English slugs.
 - `xx-001` ("World") is usually an exact copy of `xx-xx`: `rsync -a locales/xx-xx/ locales/xx-001/`, then `diff -rq` to confirm.
 - Exceptions with their own translations and localized directory names: ar, bn, es, fr, hi, id, pt, ru, ur, zh.
-- `et-001`, `th-001` and `vi-001` have no `-xx` sibling.
+- `th-001` and `vi-001` have no `-xx` sibling.
 
 ## Adding a locale
 
